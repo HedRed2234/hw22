@@ -1,0 +1,67 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f2f2f2;
+  display:flex;
+  justify-content:center;
+  padding:40px;
+}
+
+.container{
+  width:400px;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+h1{
+  text-align:center;
+}
+
+input{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+button{
+  padding:10px;
+  border:none;
+  border-radius:5px;
+  background:#4f6dff;
+  color:white;
+  cursor:pointer;
+}
+
+.contact{
+  background:#f7f7f7;
+  padding:15px;
+  border-radius:5px;
+  margin-top:10px;
+}
+
+.deleteBtn{
+  margin-top:10px;
+  background:red;
+}
+
+#message{
+  position:fixed;
+  top:20px;
+  right:20px;
+  padding:15px 20px;
+  border-radius:10px;
+  color:white;
+  font-weight:bold;
+  opacity:0;
+  transition:0.3s;
+}
